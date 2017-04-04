@@ -1,0 +1,1 @@
+Welcome to the The-DragonHearted wiki! This wiki is kinda new so don't judge, anyway we have a lot to talk about the DragonHearted but you will have to wait because the information will come out soon, i promise you that!
